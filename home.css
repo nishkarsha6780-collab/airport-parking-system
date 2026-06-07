@@ -1,0 +1,56 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('images/home.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Blur overlay */
+body:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+/* Main box */
+.home-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+    
+}
+
+/* Title */
+.home-box h2 {
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    width: 120px;
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+/* Hover effect */
+.btn:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.home-box a {
+    margin: 10px;
+}

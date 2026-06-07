@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background:url('images/p1.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Receipt box */
+.receipt-box {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Heading */
+.receipt-box h2 {
+    margin-bottom: 20px;
+}
+
+/* Button */
+button {
+    padding: 10px 15px;
+    margin-top: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+/* Link */
+a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: blue;
+}
